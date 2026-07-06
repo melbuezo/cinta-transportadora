@@ -1,1 +1,2 @@
 py detector_calidad.py
+cd "C:\Users\melbu\OneDrive\Escritorio\cinta transportadora"
